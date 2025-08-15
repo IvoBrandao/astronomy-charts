@@ -1,0 +1,3 @@
+[submodule "data/hyg"]
+	path = data/hyg
+	url = https://codeberg.org/astronexus/hyg.git
