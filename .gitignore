@@ -2,3 +2,9 @@ venv
 .venv
 .DS_Store
 ._*
+__pycache__/
+*.egg-info/
+
+# large/interactive renders: regenerate with `make images`
+output_images/*.gif
+output_images/*.html

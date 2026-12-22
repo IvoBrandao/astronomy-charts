@@ -1,0 +1,25 @@
+[project]
+name = "astrocharts"
+version = "0.2.0"
+description = "Beautiful star charts, 3D star maps and data visualizations from the HYG and Stellarium catalogs"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "matplotlib>=3.9",
+    "numpy>=2.0",
+    "pandas>=2.2",
+    "pillow>=10.0",
+    "plotly>=5.24",
+    "scipy>=1.13",
+    "tqdm>=4.66",
+]
+
+[project.scripts]
+astrocharts = "astrocharts.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["astrocharts"]
